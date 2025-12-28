@@ -3,7 +3,7 @@
     <menu id="root-menu" label="Openbox 3">
         <item label="CHITUBOX">
             <action name="Execute">
-                <execute>/chitubox/AppRun</execute>
+                <execute>/opt/CBD/CHITUBOX_Basic/CHITUBOX_Basic.sh</execute>
             </action>
         </item>
         <item label="Terminal">
